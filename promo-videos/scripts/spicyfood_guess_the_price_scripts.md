@@ -13,7 +13,7 @@ Every pack: jollof or fried rice · chicken or turkey · plantain or salad · Co
 | 2 | "Forty thousand? NO o! Thirty-five? NO! Just twenty-two thousand, five hundred naira!" | ₦40,000 ❌ (buzzer) → ₦35,000 ❌ (buzzer) → **₦22,500** ✅ (ding and confetti) |
 | 3 | "Every pack: jollof or fried rice, chicken or turkey, sweet plantain or salad, with a Coke or Fanta!" | The box builds: jollof/fried rice, chicken/turkey, plantain/salad, Coke/Fanta |
 | 4 | "Ten people? Guess again! Sixty thousand? NO! Forty-five thousand naira!" | The long-table picture: ₦60,000 ❌ → **₦45,000** ✅ |
-| 5 | "Fifteen guests? Eighty? NO! Sixty-seven thousand, five hundred!" | The party picture: ₦80,000 ❌ → **₦67,500** ✅ |
+| 5 | "Fifteen guests? Sixty-seven thousand, five hundred naira!" | The party picture with **₦67,500** |
 | 6 | "Thirty plates? Don't even guess! One hundred and thirty-five thousand naira!" | The big-crowd picture and our real 30-pack footage, with **₦135,000** |
 | 7 | "Freshly cooked, four spoons in every pack. What you see is what you get!" | Our real kitchen clips |
 | 8 | "Christmas, New Year, owambe? Order a day before your event!" | Text on screen |
@@ -35,7 +35,7 @@ Every pack: jollof or fried rice + chicken or turkey (no plantain, no salad, no 
 
 | # | Ifeoma says | On screen |
 |---|---|---|
-| 1 | "Already got your drinks? Just want the FOOD? Guess how much for five packs!" | Rice-and-chicken packs, and "GUESS THE PRICE? 🤔" |
+| 1 | "Quick game! How much for FIVE packs of jollof and chicken? Guess!" | Rice-and-chicken packs, and "GUESS THE PRICE? 🤔" |
 | 2 | "Twenty-five thousand? NO o! Just seventeen thousand, five hundred naira!" | ₦25,000 ❌ (buzzer) → **₦17,500** ✅ (ding and confetti) |
 | 3 | "Jollof or fried rice, with chicken or turkey!" | The box builds with only the rice and the chicken or turkey |
 | 4 | "Ten packs? Thirty-five thousand naira!" | **₦35,000** |
@@ -56,5 +56,6 @@ Every pack: jollof or fried rice + chicken or turkey (no plantain, no salad, no 
 
 Notes:
 - The per-pack price is never said, only the group prices.
+- Guessing is kept to 1–2 rounds per video (5 and 10 in Video 1, 5 only in Video 2). The other prices are said straight.
 - The wrong guesses are always higher than the real price, so every real price feels like a win.
 - Drinks are Coke and Fanta only (no Malt, no Zobo).
