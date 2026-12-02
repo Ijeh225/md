@@ -12,9 +12,9 @@ Every pack: jollof or fried rice · chicken or turkey · plantain or salad · Co
 | 1 | "Quick game! How much to feed FIVE people with SpicyFood? Guess!" | The five-friends picture with "GUESS THE PRICE? 🤔" and a ticking timer |
 | 2 | "Forty thousand? NO o! Just twenty-two thousand, five hundred naira!" | ₦40,000 ❌ (buzzer) → **₦22,500** ✅ (ding and confetti) |
 | 3 | "Every pack: jollof or fried rice, chicken or turkey, sweet plantain or salad, with a cold Coke or Fanta!" | The box builds: jollof/fried rice, chicken/turkey, plantain/salad, Coke/Fanta |
-| 4 | "Ten people? Sixty thousand? NO! Forty-five thousand naira!" | The long-table picture: ₦60,000 ❌ → **₦45,000** ✅ |
+| 4 | "Ten people? Forty-five thousand naira!" | The long-table picture with **₦45,000** |
 | 5 | "Fifteen guests? Sixty-seven thousand, five hundred naira!" | The party picture with **₦67,500** |
-| 6 | "Thirty plates? Don't even guess! One hundred and thirty-five thousand naira!" | The big-crowd picture and our real 30-pack footage, with **₦135,000** |
+| 6 | "Thirty plates? One hundred and thirty-five thousand naira!" | The big-crowd picture and our real 30-pack footage, with **₦135,000** |
 | 7 | "Order a day before your event!" | Text on screen, with the kitchen clips |
 | 8 | "Call or WhatsApp zero nine zero four, zero four two, two nine six four! SpicyFood, order now!" | The number in blocks, then the end screen |
 
@@ -55,6 +55,6 @@ Every pack: jollof or fried rice + chicken or turkey (no plantain, no salad, no 
 
 Notes:
 - The per-pack price is never said, only the group prices.
-- Guessing is kept to 1–2 rounds per video (5 and 10 in Video 1, 5 only in Video 2). The other prices are said straight.
+- Only one guessing round per video (the first, 5 people/packs). All other prices are said straight.
 - The wrong guesses are always higher than the real price, so every real price feels like a win.
 - Drinks are Coke and Fanta only (no Malt, no Zobo).
