@@ -1,5 +1,6 @@
 [softly, tempting] Look at this turkey... now imagine SIX of them.
-[warmly] Odogwu 4 Litres: two bowls, six big proteins, feeds six. Twenty-six thousand naira!
+[warmly] Odogwu 4 Litres: two bowls, six big proteins, feeds six. Twenty-six thousand!
 6 Litres: three bowls, nine proteins, feeds nine. Thirty-nine thousand!
-[playful] And you choose wetin enter your bowls: two jollof, two fried rice, or one of each. Chicken or turkey? Na your choice!
-[excited] Your people plenty? Add more bowls: 8 Litres, 10 Litres, any size you want!
+[playful] You choose: two jollof, two fried rice, or one of each. Chicken or turkey!
+Need more? 8 Litres, 10 Litres!
+[urgent, friendly] Order now, before your event, make e land on time!
