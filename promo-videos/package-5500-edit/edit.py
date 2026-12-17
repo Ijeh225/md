@@ -62,7 +62,7 @@ for f in fs:
     img=Image.fromarray(cv2.cvtColor(im,cv2.COLOR_BGR2RGB)).convert('RGBA')
     ls=[]
     if f<=99: ls.append(BOX)
-    if 4.0<t<9.47: ls+= [fade(AJE,t-7.8),fade(APA,t-8.6)]
+    if 4.0<t<9.47: ls+= [fade(AJE,t-8.1),fade(APA,t-8.6)]
     for L in ls:
         if L is not None: img=Image.alpha_composite(img,L)
     img.convert('RGB').save(f'{OUT}/{f:04d}.jpg',quality=95)
