@@ -1,0 +1,18 @@
+Transcript: "Spicy food 1.MOV" (35 seconds)
+
+VOICE
+[00:00] Here is everything 5,500 naira can get you, with delivery to Surulere, Mile 2, Ago, or Amuwo Odofin for a flat rate of 1,000 naira.
+[00:09] Yes, you heard me right.
+[00:11] Start with our party jollof rice or fried rice, then pick either turkey or chicken, add salad or plantain on the side, and your zobo is already included.
+[00:20] Eh, in this Lagos oh, don't play.
+[00:22] Food, side, and drink for 5,500 naira.
+[00:26] Of course, you're in.
+[00:27] So click the link, grab your sharp, sharp lunch, and get it delivered for 1,000 naira flat rate if you are within this location.
+
+TEXT ON SCREEN (approximate times)
+0:00-0:03  White box: "SURULERE, MILE 2, AGO, AMUWO ODOFIN"
+0:01-0:03  "#5,500" with red underline
+0:04-0:09  Labels with pointer lines: "SURULERE", "MILE 2", "AGO", "AMUWO ODOFIN"
+0:08-0:09  "#1,000"
+0:25-0:27  "#5,500"
+0:27-0:30  "CLICK THE LINK >>"
