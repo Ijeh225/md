@@ -1,0 +1,31 @@
+SPICYFOOD STOREFRONT - AI PROMPTS
+Attach the storefront photo (spicyfood_storefront_original.webp) with each image prompt.
+
+=====================================================================
+PROMPT 1 - CLEAN, FINISHED STORE (picture)
+=====================================================================
+Edit this photo of my restaurant, "Spicy Food - Party Jollof / Swallow", in Lagos, Nigeria. Keep the building, the black and red shop front, the red and black diamond panels and the "Spicy Food" signboard exactly as they are. Do not change the sign, the logo or the colours.
+
+Make it look like a finished, open, busy shop:
+- Remove the man in the flowered shirt, the tools, cables, cement bags, the plastic chair, bricks and all the building mess on the ground.
+- Remove the metal scaffolding on the right.
+- Make the floor in front of the shop clean, neat tiles.
+- Fill the two open counter windows with clean glass and, inside, stainless steel food warmers (bain-marie trays) full of hot party jollof rice, fried rice, fried chicken, turkey, fried plantain and salad, with soft warm lights shining on the food.
+- Behind the counter, a clean bright interior with warm lighting.
+- In front of the shop, a few happy Nigerian customers (men and women, casual Lagos clothing) queuing and holding SpicyFood take-away packs.
+- Bright sunny daytime, realistic photo, sharp and high quality, same camera angle.
+
+=====================================================================
+PROMPT 2 - SAME STORE WITH THE SPEAKER INSIDE (picture for the talking video)
+=====================================================================
+Using the cleaned-up Spicy Food shop, show a friendly Nigerian woman in her late 20s, dark skin, natural hair neatly packed, wearing a clean red chef apron and a black chef cap, standing behind the counter window between the food warmers. She is smiling and looking straight at the camera. Camera closer, at chest height, so she fills the middle of the picture, with the food warmers and the "Spicy Food" sign partly visible behind/above her. Warm, bright, realistic photo. No other text added.
+
+=====================================================================
+PROMPT 3 - TALKING VIDEO (use the picture from Prompt 2)
+=====================================================================
+Animate this woman so she speaks naturally to the camera with a warm smile, small nods and gentle hand gestures, realistic lip-sync. The background stays still except light steam rising from the food warmers. Steady camera, slow gentle push-in. Vertical 9:16, about 25 seconds.
+
+VOICE: Female, warm Nigerian English accent, grateful and friendly.
+
+SCRIPT:
+"Hello, my people! From all of us at SpicyFood, thank you so much for ordering from us this year. Thank you for trusting us, and for every kind word and every referral. May God bless you and your family. May 2027 bring you good health, joy, and plenty of good food on your table. Happy New Year from the SpicyFood family!"
