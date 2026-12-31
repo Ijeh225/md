@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(Poppins-ExtraBold.ttf)}
+@font-face{font-family:R;src:url(Rubik.ttf);font-weight:300 900}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:var(--h);overflow:hidden}
+body{background:radial-gradient(ellipse at 50% 38%,#FFF7EC 0%,#FFE6C7 45%,#F9C88F 100%);font-family:R;color:#3B1A0C;position:relative}
+.rays{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 46%,rgba(255,255,255,.22) 0 6deg,rgba(255,255,255,0) 6deg 14deg);mask:radial-gradient(circle at 50% 46%,#000 0,#000 35%,transparent 75%)}
+.dot{position:absolute;border-radius:50%}
+.wrap{zoom:var(--z);width:calc(1080px / var(--z));height:calc(var(--h) / var(--z));position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:var(--pad) 70px}
+.logo{width:150px}
+.pill{background:#C8102E;color:#fff;font:800 30px R;letter-spacing:2px;padding:14px 34px;border-radius:40px;margin-top:18px}
+h1{font:44px/1.12 P;text-align:center;margin-top:26px}
+.sub{font:600 32px R;margin-top:14px;text-align:center;color:#6b3a1e}
+.food{width:calc(990px / var(--z));height:var(--food);margin:10px 0;display:flex;align-items:flex-end;justify-content:center;gap:14px}
+.food img{max-width:calc(318px / var(--z));max-height:100%;object-fit:contain;filter:drop-shadow(0 18px 18px rgba(90,40,10,.28))}
+.back{background:#3B1A0C;color:#fff;border-radius:34px;padding:26px 60px 30px;text-align:center;box-shadow:0 14px 30px rgba(60,20,5,.25)}
+.back .l1{font:700 30px R;letter-spacing:6px;color:#FFC94A}
+.back .l2{font:74px/1.05 P;margin-top:6px}
+.back .l3{font:46px/1.1 P;color:#FFC94A}
+.thanks{font:600 30px R;margin-top:22px;text-align:center}
+.web{font:700 26px R;color:#8a4a22;margin-top:8px;letter-spacing:1px}
+</style></head><body>
+<div class="rays"></div><div id="dots"></div>
+<div class="wrap">
+ <div style="display:flex;flex-direction:column;align-items:center">
+  <img class="logo" src="logo.png">
+  <div class="pill">OPEN TODAY · LAST ORDERS</div>
+  <h1>We're taking a short<br>holiday break</h1>
+  <div class="sub">Closed from tomorrow, Friday 1st January</div>
+ </div>
+ <div class="food">
+  <img src="fried_rice_big_turkey.png" style="max-height:88%">
+  <img src="jollof_big_turkey.png" style="max-height:100%">
+  <img src="spaghetti_big_turkey.png" style="max-height:88%">
+ </div>
+ <div style="display:flex;flex-direction:column;align-items:center">
+  <div class="back"><div class="l1">WE'RE BACK ON</div><div class="l2">Wednesday</div><div class="l3">6th January 2027</div></div>
+  <div class="thanks">Thank you for a delicious 2026!</div>
+  <div class="web">spicyfood.com.ng</div>
+ </div>
+</div>
+<script>
+const H=+getComputedStyle(document.documentElement).getPropertyValue('--h').replace('px','');
+const c=['#C8102E','#F2A900','#E4572E','#FFC94A','#8BC34A'];let s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;
+const d=document.getElementById('dots');
+for(let i=0;i<46;i++){const e=document.createElement('div');e.className='dot';const z=6+r()*12;const x=r()*1080,y=r()*H;
+ if(x>150&&x<930&&y>H*.12&&y<H*.9)continue;
+ Object.assign(e.style,{width:z+'px',height:z+'px',left:x+'px',top:y+'px',background:c[i%5],opacity:.85});d.appendChild(e)}
+</script></body></html>
