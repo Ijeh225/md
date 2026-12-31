@@ -1,0 +1,39 @@
+SPICYFOOD.CF - AI TALKING VIDEO PROMPTS (2 videos)
+Use with a talking-avatar / AI video tool (e.g. HeyGen, Hedra, Runway, Kling, Google Veo).
+Format for both: vertical 9:16, 1080 x 1920, about 20 seconds.
+
+=====================================================================
+VIDEO 1 - THANK YOU, CUSTOMERS
+=====================================================================
+VIDEO PROMPT:
+A warm, friendly Nigerian woman in her late 20s, dark skin, natural hair neatly packed, wearing a clean red chef apron with a small white "SpicyFood.CF" text on the chest, stands in a bright, clean Lagos restaurant kitchen. Soft warm lighting, gold and orange tones, a little New Year sparkle in the background, slightly out of focus. She looks straight at the camera, smiles and speaks naturally with gentle hand gestures, like she is talking to a loyal customer. Medium close-up, steady camera, slow gentle push-in. Realistic, high quality, natural lip-sync.
+
+VOICE: Female, warm, Nigerian English accent, friendly and grateful, normal speaking pace.
+
+SCRIPT (what she says):
+"Hello, my people! From all of us at SpicyFood, thank you so much for ordering from us this year. Every jollof, every fried rice, every plate you enjoyed, we cooked it with love for you. Thank you for trusting us. Happy New Year from the SpicyFood family!"
+
+END CARD (last 2 seconds): SpicyFood.CF logo on a warm background + "Thank you for a delicious 2026!"
+
+=====================================================================
+VIDEO 2 - LAST DAY TO ORDER (split screen)
+=====================================================================
+VIDEO PROMPT:
+Vertical split-screen video. LEFT HALF: the same friendly Nigerian woman in the red SpicyFood.CF apron, in a bright warm kitchen, talking to the camera with energy and a little urgency, smiling, natural hand gestures, realistic lip-sync. RIGHT HALF: a warm cream-to-orange background where the attached SpicyFood food photos slide down one after another from top to bottom in a smooth, continuous rolling motion, like a slow food carousel: jollof rice with turkey, fried rice with turkey, spaghetti with turkey, plantain, salad, the red SpicyFood N5,500 box. Each food photo stays fully visible, sharp and unchanged (do not redraw the food). Small confetti sparkles at the edges. Logo small at the top of the right side.
+
+VOICE: Female, Nigerian English accent, upbeat and friendly, slightly fast but clear.
+
+SCRIPT (what she says):
+"Today is your last chance to order SpicyFood this year! We are closed from tomorrow, Friday the first of January, and we will be back on Wednesday, the sixth of January. So place your order right now, and enjoy your SpicyFood meal before the year runs out. Order now on WhatsApp, or on spicyfood dot com dot n g!"
+
+TEXT ON SCREEN (bottom, big and clear):
+- "LAST DAY TO ORDER - TODAY!"
+- then: "Closed Fri 1st Jan · Back Wed 6th Jan 2027"
+- last 2 seconds: logo + "spicyfood.com.ng · WhatsApp 0904 042 2964"
+
+=====================================================================
+TIPS
+- Most talking-avatar tools want the script typed in separately from the prompt: paste the SCRIPT into the "script" / "text to speech" box and pick a Nigerian female voice.
+- If the tool can't do split screen, make the talking part and the food rolling part as two clips, then put them side by side in CapCut (Layout > split screen).
+- Upload the food pictures I sent you for the rolling part.
+- Check spellings of the dates and website on any text the AI adds.
