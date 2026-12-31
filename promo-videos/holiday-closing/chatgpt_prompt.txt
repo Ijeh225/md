@@ -1,0 +1,26 @@
+Design a festive social media flyer for a Lagos food business called SpicyFood.CF, announcing a short holiday break. Use the attached logo and food photos exactly as they are. Do not redraw or change the food, the containers or the logo.
+
+Size: 1080 x 1350 (portrait, Instagram/Facebook feed). Also make a 1080 x 1920 version for WhatsApp Status.
+
+Text on the flyer (use exactly this wording, spelled exactly like this):
+- OPEN TODAY · LAST ORDERS
+- We're taking a short holiday break
+- Closed from tomorrow, Friday 1st January
+- WE'RE BACK ON
+- Wednesday, 6th January 2027
+- Thank you for a delicious 2026!
+- spicyfood.com.ng
+- WhatsApp: 0904 042 2964
+
+Layout:
+- Logo at the top centre.
+- Headline under the logo.
+- The food photos in the middle, large and fully visible. No dish should be cut off or hidden behind another.
+- "WE'RE BACK ON Wednesday, 6th January 2027" big and easy to read near the bottom.
+- Website and WhatsApp number small at the very bottom.
+
+Style:
+- Warm, appetising and festive (New Year feel). Warm background colours such as cream, gold, orange and deep red that match the logo.
+- A little confetti or sparkle around the edges only, never over the food.
+- The food is the star. Keep the text short and clean.
+- No extra words, prices or offers beyond the text above.
